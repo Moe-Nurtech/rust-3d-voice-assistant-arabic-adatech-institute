@@ -1,0 +1,1 @@
+ollama create ada-ar -f ./Modelfile
